@@ -1,0 +1,4 @@
+event	valve	start_min	end_min	min_ml	max_ml
+north-morning	north	120	124	19000	21000
+west-morning	west	121	124	10000	12000
+orchard	orchard	122	126	8000	9000
